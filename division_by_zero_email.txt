@@ -1,0 +1,13 @@
+From: Product Manager <pm@example.com>
+To: Encrypter15 (encrypter15@gmail.com)
+Subject: Urgent Bug Report: Issue with division_by_zero.py
+
+Hi Encrypter15,
+
+We've received a report about an issue with the script named "division_by_zero.py".
+Users are reporting a crash when the program tries to perform a division. It seems to be encountering a 'ZeroDivisionError'.
+
+Can you please look into this as soon as possible?
+
+Thanks,
+[Product Manager Name]

@@ -1,0 +1,13 @@
+From: Product Manager <pm@example.com>
+To: Encrypter15 (encrypter15@gmail.com)
+Subject: Urgent Bug Report: Issue with missing_parenthesis.py
+
+Hi Encrypter15,
+
+We've received a report about an issue with the script named "missing_parenthesis.py".
+The program is crashing with a syntax error on startup. It seems to be related to a print statement.
+
+Can you please look into this as soon as possible?
+
+Thanks,
+[Product Manager Name]

@@ -1,0 +1,13 @@
+From: Product Manager <pm@example.com>
+To: Encrypter15 (encrypter15@gmail.com)
+Subject: Urgent Bug Report: Issue with infinite_loop.py
+
+Hi Encrypter15,
+
+We've received a report about an issue with the script named "infinite_loop.py".
+The program is getting stuck and not terminating. It appears to be an infinite loop, continuously printing the same value.
+
+Can you please look into this as soon as possible?
+
+Thanks,
+[Product Manager Name]

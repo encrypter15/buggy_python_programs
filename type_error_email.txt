@@ -1,0 +1,13 @@
+From: Product Manager <pm@example.com>
+To: Encrypter15 (encrypter15@gmail.com)
+Subject: Urgent Bug Report: Issue with type_error.py
+
+Hi Encrypter15,
+
+We've received a report about an issue with the script named "type_error.py".
+The function designed to combine a string and a number is failing with a 'TypeError'. It's not handling the different data types correctly.
+
+Can you please look into this as soon as possible?
+
+Thanks,
+[Product Manager Name]

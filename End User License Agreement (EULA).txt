@@ -1,0 +1,54 @@
+End User License Agreement (EULA)
+
+Effective Date: [Insert Date]  
+Software Name: [Insert Software Name]  
+Licensor: Richard Hayes (encrypter15)  
+Licensee: [Insert Customer Name or Entity]
+
+---
+
+1. Grant of License
+Licensor grants Licensee a non-exclusive, non-transferable license to use the Software for commercial purposes as outlined in the purchased plan. Licensee may not sublicense, resell, or redistribute the Software without written permission.
+
+---
+
+2. License Tiers
+Licensee agrees to the terms of the selected license tier:
+- Solo License: $[Insert Price]/year — for individual use  
+- Team License: $[Insert Price]/year — up to 5 users  
+- Enterprise License: $[Insert Price]/year — unlimited users, priority support
+
+---
+
+3. Ownership & Restrictions
+Licensor retains full ownership of the Software. Licensee shall not:
+- Modify or reverse engineer the Software  
+- Remove branding or copyright notices  
+- Use the Software in violation of any laws
+
+---
+
+4. Support & Updates
+Licensor will provide updates and support as outlined in the license tier. Support is available via email at encrypter15@gmail.com.
+
+---
+
+5. Termination
+Licensor may terminate this agreement if Licensee breaches any term. Upon termination, Licensee must cease use and delete all copies of the Software.
+
+---
+
+6. Limitation of Liability
+Licensor is not liable for any damages arising from use of the Software, including loss of data, revenue, or business interruption.
+
+---
+
+7. Governing Law
+This agreement is governed by the laws of the State of Georgia, United States.
+
+---
+
+8. Contact
+For questions, upgrades, or enterprise licensing:  
+📧 encrypter15@gmail.com  
+🌐 https://github.com/encrypter15

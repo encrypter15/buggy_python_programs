@@ -1,0 +1,13 @@
+From: Product Manager <pm@example.com>
+To: Encrypter15 (encrypter15@gmail.com)
+Subject: Urgent Bug Report: Issue with logic_error_calculation.py
+
+Hi Encrypter15,
+
+We've received a report about an issue with the script named "logic_error_calculation.py".
+Customer feedback indicates the average calculation is incorrect. The program is producing an unexpected result, likely due to a logic error in the formula.
+
+Can you please look into this as soon as possible?
+
+Thanks,
+[Product Manager Name]
